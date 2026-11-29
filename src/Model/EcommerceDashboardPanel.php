@@ -177,7 +177,7 @@ class EcommerceDashboardPanel extends DashboardPanel
             $daysBack = $this->DaysBack ?: $this->Config()->defaults['DaysBack'];
         }
 
-        return '"OrderStatusLog"."Created" > ( NOW() - INTERVAL ' . $daysBack . ' DAY )';
+        return '"OrderStatusLog"."Created" > ( NOW() - INTERVAL ' . (int) $daysBack . ' DAY )';
     }
 
     protected function CalculatedDaysBack()

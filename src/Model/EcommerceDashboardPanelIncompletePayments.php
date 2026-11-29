@@ -41,7 +41,7 @@ class EcommerceDashboardPanelIncompletePayments extends EcommerceDashboardPanel
     protected function calculateOnDaysback($daysBack)
     {
         $allPayments = EcommercePayment::get()
-            ->where('"EcommercePayment"."LastEdited" > ( NOW() - INTERVAL ' . $daysBack . ' DAY )');
+            ->where('"EcommercePayment"."LastEdited" > ( NOW() - INTERVAL ' . (int) $daysBack . ' DAY )');
         $list = $allPayments->column('Status');
         $total = count($list);
         $totals = [];

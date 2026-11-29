@@ -1,44 +1,43 @@
 {
-    "name": "sunnysideup/ecommerce_dashboard",
-    "type": "silverstripe-vendormodule",
-    "description": "Adds a dash board to the silverstripe e-commerce application",
-    "keywords": [
-        "Silverstripe-CMS",
-        "CMS",
-        "Silverstripe",
-        "e-commerce",
-        "e-commerce dashboard",
-        "sales",
-        "dashboard",
-        "statistics",
-        "sales",
-        "management summary"
-    ],
-    "license": "BSD-3-Clause",
-    "authors": [
-        {
-            "name": "Nicolaas Francken",
-            "email": "modules@sunnysideup.co.nz",
-            "role": "lead developer"
-        }
-    ],
-    "require": {
-        "php": "^8.3",
-        "sunnysideup/ecommerce": "^33.0",
-        "sunnysideup/dashboard": "dev-main",
-        "sunnysideup/dashboardmods": "dev-main",
-        "silverstripe/recipe-cms": "^6.0",
-        "silverstripe/framework": "^6"
-    },
-    "extra": {
-        "expose": [
-            "client/images",
-            "client/css"
-        ]
-    },
-    "autoload": {
-        "psr-4": {
-            "Sunnysideup\\EcommerceDashboard\\": "src/"
-        }
+  "name": "sunnysideup/ecommerce_dashboard",
+  "type": "silverstripe-vendormodule",
+  "description": "Adds a dash board to the silverstripe e-commerce application",
+  "keywords": [
+    "Silverstripe-CMS",
+    "CMS",
+    "Silverstripe",
+    "e-commerce",
+    "e-commerce dashboard",
+    "sales",
+    "dashboard",
+    "statistics",
+    "sales",
+    "management summary"
+  ],
+  "license": "BSD-3-Clause",
+  "authors": [
+    {
+      "name": "Nicolaas Francken",
+      "email": "modules@sunnysideup.co.nz",
+      "role": "lead developer"
     }
+  ],
+  "require": {
+    "sunnysideup/ecommerce": "dev-main",
+    "sunnysideup/dashboard": "dev-main",
+    "sunnysideup/dashboardmods": "dev-main",
+    "silverstripe/recipe-cms": "^6.0",
+    "silverstripe/framework": "^6.3.10"
+  },
+  "extra": {
+    "expose": [
+      "client/images",
+      "client/css"
+    ]
+  },
+  "autoload": {
+    "psr-4": {
+      "Sunnysideup\\EcommerceDashboard\\": "src/"
+    }
+  }
 }
