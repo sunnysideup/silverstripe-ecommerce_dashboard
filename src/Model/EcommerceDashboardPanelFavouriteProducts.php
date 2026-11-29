@@ -52,9 +52,7 @@ class EcommerceDashboardPanelFavouriteProducts extends EcommerceDashboardPanel
             foreach ($submittedOrders as $order) {
                 foreach ($order->Items() as $item) {
                     $key = $item->BuyableClassName . '.' . $item->BuyableID;
-                    if (! isset($buyableArray[$key])) {
-                        $buyableArray[$key] = 0;
-                    }
+                    $buyableArray[$key] ??= 0;
 
                     ++$buyableArray[$key];
                 }

@@ -22,7 +22,7 @@ class EcommerceTaskDashboardReset extends BuildTask
 {
     protected string $title = 'Reset all dashboard settings';
 
-    private static $segment = 'ecommerce-dashboard-reset';
+    protected static string $commandName = 'ecommerce-dashboard-reset';
 
     protected static string $description = 'Resets all data set for the dashboard customisation.  There is NO undo!';
 
