@@ -44,9 +44,7 @@ class EcommerceDashboardPanelIncompletePayments extends EcommerceDashboardPanel
         $total = count($list);
         $totals = [];
         foreach ($list as $status) {
-            if (! isset($totals[$status])) {
-                $totals[$status] = 0;
-            }
+            $totals[$status] ??= 0;
             ++$totals[$status];
         }
 

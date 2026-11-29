@@ -2,6 +2,9 @@
 
 namespace Sunnysideup\EcommerceDashboard\Tasks;
 
+use Symfony\Component\Console\Input\InputInterface;
+use SilverStripe\PolyExecution\PolyOutput;
+use Symfony\Component\Console\Command\Command;
 use SilverStripe\Dev\BuildTask;
 use SilverStripe\ORM\DB;
 
@@ -15,9 +18,9 @@ use SilverStripe\ORM\DB;
  */
 class EcommerceTaskDashboardReset extends BuildTask
 {
-    protected $title = 'Reset all dashboard settings';
+    protected string $title = 'Reset all dashboard settings';
 
-    protected $description = 'Resets all data set for the dashboard customisation.  There is NO undo!';
+    protected static string $description = 'Resets all data set for the dashboard customisation.  There is NO undo!';
 
     protected $tables = [
         'DashboardBlogEntryPanel',
@@ -39,12 +42,13 @@ class EcommerceTaskDashboardReset extends BuildTask
         'EcommerceDashboardPanelSearchHistory',
     ];
 
-    public function run($request)
+    protected function execute(InputInterface $input, PolyOutput $output): int
     {
         foreach ($this->tables as $table) {
             DB::alteration_message('deleting ' . $table, 'deleted');
             DB::query('DELETE FROM ' . $table . ';');
         }
         DB::alteration_message('------------------ END ------------------');
+        return Command::SUCCESS;
     }
 }

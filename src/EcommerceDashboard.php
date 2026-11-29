@@ -2,9 +2,9 @@
 
 namespace Sunnysideup\EcommerceDashboard;
 
+use SilverStripe\Model\List\ArrayList;
 use SilverStripe\Security\Permission;
 use SilverStripe\Admin\LeftAndMain;
-use SilverStripe\ORM\ArrayList;
 use Sunnysideup\Dashboard\Dashboard;
 use Sunnysideup\EcommerceDashboard\Model\EcommerceDashboardPanel;
 
