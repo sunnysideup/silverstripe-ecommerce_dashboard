@@ -8,13 +8,21 @@
 [![Monthly Downloads](https://poser.pugx.org/sunnysideup/ecommerce_dashboard/d/monthly)](https://packagist.org/packages/sunnysideup/ecommerce_dashboard)
 
 
-## Documentation
+## TL;DR
 
+Adds a dashboard to your Silverstripe e-commerce application.  
 
+### notes
 
- * [Developer Docs](docs/en/INDEX.md)
- * [User Guide](docs/en/userguide.md)
- * [API Docs](http://docs.ssmods.com/sunnysideup/ecommerce_dashboard/classes.xhtml)
+I found that, while I was developing the module, it crashed from time to time.  
+For that, I have included a task to reset the dashboard altogether.
+
+It makes the standard dashboard inoperable, but you can add your own panels to this dashboard.
+
+### Credits:
+
+ * google for colours and icons
+ * Uncle Cheese and Noami for their base modules
 
 
 ## Requirements
